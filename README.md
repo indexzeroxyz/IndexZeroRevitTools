@@ -21,4 +21,4 @@ Via **Ajout/Suppression de programmes** dans Windows.
 
 ## Contact
 
-daniel.hurtubise@indexzero.xyz
+dev@indexzero.xyz
