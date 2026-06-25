@@ -4,7 +4,9 @@ Suite d'outils pour Autodesk Revit 2026/2027 par IndexZero.
 
 ## Outils inclus
 
-- **Localisation des éléments** — Permet d'inscrire des paramètres de pièces dans des éléments ou la pièce est dans un fichierr lier
+- **Créer une vue de légende par catégorie** — Créer une légende des types de murs, sols, toit et plafonds
+
+- **Localisation des éléments** — Permet d'inscrire des paramètres de pièces dans des éléments ou la pièce est dans un fichier lier
 - **Cotation automatique** —  Cotation automatique des pièces
   
 - **Chemins de câble - Type de service** —  Renseigne le type de service d'un chemin de câble
