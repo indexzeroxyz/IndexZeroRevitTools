@@ -19,6 +19,7 @@ Suite d'outils pour Autodesk Revit 2026/2027 par IndexZero.
 - **Création des sous-projets** — Créer les sous-projets selon des gabarits
 - **Indices des feuilles** — Règle l'indice sur plusieurs feuilles
 - **Fiches d'espaces** — Création de fiche espace
+- **Model Checker** — Permet de contrôler des fichiers selon des règles personnalisables
 
 - **Outils Cloud - Mettre à jour** — Mise à jour de projet, gabarits et familles
 - **Outils Cloud - Initier vers le cloud** — Initialise des fichiers vers Forma
