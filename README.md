@@ -8,7 +8,6 @@ Suite d'outils pour Autodesk Revit 2026/2027 par IndexZero.
 2. Lancez le fichier .exe (droits administrateur requis)
 3. Vous pourriez avoir un soucis avec le Smart App Control
 4. Redémarrez Revit
-5. 
 
 ## Désinstallation
 
